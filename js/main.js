@@ -1,3 +1,9 @@
+/* כניסה לאתר תמיד מתחילה מראש העמוד:
+   בלי שחזור מיקום גלילה מביקור קודם ובלי קפיצה לעוגן (#) בקישור */
+if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+if (location.hash) history.replaceState(null, "", location.pathname + location.search);
+window.scrollTo(0, 0);
+
 /* =========================================================
    עץ השקד – הגדרות (לשנות כאן!)
    ========================================================= */
